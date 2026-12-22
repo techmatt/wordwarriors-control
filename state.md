@@ -21,7 +21,7 @@ Every item for Matt sits in exactly one place. **Waiting on Matt**: what queued 
 
 ## Queued and running
 
-nothing.
+In order: 199 five villains (Seraphina, Scar, Meryl, Jasmine, Anna, each with a fight of its own; no evil family members, Matt 2026-12-22), 200 general cleanup, 201 test cleanup, 202 bug hunt (difficulty 2 first; it covers only words live by then, so 198's picks are promoted ahead of it if Matt has picked), 203 disk cleanup.
 
 ## Maintenance
 
@@ -64,7 +64,7 @@ none
 
 Each item names the checkpoint it is due from; due items are top-level bullets that say "due" (the digest copies only those). Conductor findings never go here: only in `C:\Code\claude-conductor\planner-notes.md` *For HANDOFF Open*.
 
-- **New-character checklist, due from checkpoint #6093** (195's friction): its staging defaults (no quest or hub scenes, a plain brawl) broke rules the unit tests enforce (every character has a quest and hub scenes; every active villain fights differently). Add a short "a new roster character needs" list to `docs/content.md`, as a parked edit on the next serial item.
+None. The new-character checklist is in 200's prompt.
 
 ## Planner habits
 
