@@ -21,7 +21,9 @@ Every item for Matt sits in exactly one place. **Waiting on Matt**: what queued 
 
 ## Queued and running
 
-In order: 202 test cleanup (running), 203 bug hunt (difficulty 2 first; also the fights `npm run qa` doesn't play yet: Kronos's and 199's five), 204 disk cleanup.
+In order: 202 test cleanup (running), 203 bug hunt (difficulty 2 first), 204 disk cleanup, 205 (frees the vocabulary, settles 201's deferred calls, adds a progress readout command: its JSON feeds the page "Julia's word progress", https://claude.ai/artifact/M2pU2e78mduv8dXySWEUGp).
+
+For the next bug hunt after 205: `npm run qa` doesn't play Kronos's fight or 199's five.
 
 ## Maintenance
 
