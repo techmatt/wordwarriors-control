@@ -32,7 +32,7 @@ Triggers: **bug hunt** after a wave of big features or a new surface; **general 
 - Bug hunt: 181 (2026-11-16, Hunt 13; ended early on Matt's word; resume from its *Where the next hunt resumes*).
 - General cleanup: 201 (2026-12-22; parked games in `src/scenes/parked/`; its deferred calls are in `paged.md`; `content.md`, `rulings.md`, `README.md` and `CLAUDE.md` sit at their size budget, so an addition needs a cut).
 - Cleanup: 076 (2026-10-21).
-- Test cleanup: 105 (2026-10-22, partial; owed: a timed 3-worker run, splitting `episode.spec`'s real-time tests, a 20 ms `WW_POLL_MS` default if two full runs stay green, 4-6 workers if memory allows).
+- Test cleanup: 202 (2026-12-22; nothing owed from 105. Next idea: Phaser's frame limit, which keeps battles from running faster than 10x in tests).
 - claude.md cleanup: 180 (2026-11-16; 15.0 KB).
 - Disk space cleanup: 185 (2026-11-16; 14.2 → 5.5 GB). Hunt shots are JPEG now (~6x smaller); a hunt's shots thin once its Matt's-calls rows are ruled (`tests/qa/prune.ts`).
 - Content cleanup: 127 (2026-10-23, the word audit).
@@ -61,7 +61,7 @@ None.
 - **Pauses (Matt, 2026-10-25):** the journey map's 2.6 s, part 1's VS cards (2.3 s) and the hub-to-room ~1.4 s are fine as they are.
 - **Ultracode:** on for bug hunts, cleanups and multi-part items; off for items serial on one machine-saturating resource (full test-suite timing runs).
 - **Audits (Matt, 2026-10-20):** the planner adds `audit: true` on its own judgment for a big pass through much-changed code, saying so in the reply.
-- **Tests (Matt):** faster over thorough where reasonable; `npm test` plus the browser tests covering the change, full suite only when clearly needed (in the repo's CLAUDE.md).
+- **Tests (Matt):** faster over thorough where reasonable; `npm test` plus the browser tests covering the change, `test:slow` and `test:all` only when clearly needed (in the repo's CLAUDE.md).
 - **Live recorder (Matt, 2026-10-20):** `C:\Code\techmatt.github.io\phonics-recorder.html` is the live hosted copy; since 172 the repo's tools copy it there whenever they rewrite it (`syncHosted`), uncommitted; Matt commits that repo. `?only=<sounds>` gives any targeted set.
 - **Storage policy (Matt, 2026-10-18):** git (source, data, recordings, game-sized art) / Drive `C:\Code\gdrive-sync\wordwarriors\` (`art-originals`, `voice-gen`), junctioned and shared into worktrees via conductor.toml / nowhere (rebuildable).
 - Auto-push on (`push = true`); `background` globs set; worktrees run `npm ci` at creation.
