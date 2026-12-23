@@ -20,7 +20,7 @@ Every item for Matt sits in exactly one place. **Waiting on Matt**: what queued 
 
 ## Queued and running
 
-Nothing queued or running.
+206: 40 early-reader words (vowel spellings, everyday verbs; ends at a picker, promotion is a later prompt), 16 little words in the boss's choice and the sentence game, and more power names said aloud.
 
 For the next bug hunt after 205: `npm run qa` doesn't play Kronos's fight or 199's five.
 
