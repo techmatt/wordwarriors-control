@@ -13,3 +13,5 @@
 - **M93, missed words come back late** (203): a median 8-9 episodes in simulation; a bigger weight doesn't cure it and delays new words. Default: leave. Hunt's pick: a due date, back within 5 episodes, at most one such word an episode.
 - **M94, one move word can take over** (203): each miss keeps it coming back, so it is the right pad 3-4x its share. Default: leave, as 198 ruled. Hunt's pick: three right reads in a row make it "read well" again; do it with M93.
 - **M95, "These stones are quiet. Read them yourself!"** (203): opens every level 2 bridge, three times a visit. Default: leave. Hunt's pick: once a visit, then the usual slide line.
+- **Disk, Drive deletes** (204; need Matt's word): `art-originals/alts/` (25 MB, 199's unoffered first drafts) and the archive's passed-on candidates (~115 MB, from 183, 188, 199). Default: keep. Cleanup's pick: delete both, keep the decided rounds' sheets.
+- **Disk, live art's full-size originals** (204): ~1.07 GB PNG; lossless WebP would shrink them but every art tool must learn to read it. Default: keep.
