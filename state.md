@@ -21,7 +21,7 @@ Every item for Matt sits in exactly one place. **Waiting on Matt**: what queued 
 
 ## Queued and running
 
-In order: 200 ("read" voicing, stuck Charge slot, good Kronos and good Bavmorda as allies, the heard-words rule), 201 general cleanup (holds the new-character checklist), 202 test cleanup, 203 bug hunt (difficulty 2 first), 204 disk cleanup. `art_alts_199` (backdrops, forts, lamp, carpet) waits on Matt's picks: promote with `--round=art_alts_199`; a new ice fort also needs its cracked version drawn to match.
+In order: 200 ("read" voicing, stuck Charge slot, good Kronos and good Bavmorda as allies, the heard-words rule, 199's two changed pictures), 201 general cleanup (holds the new-character checklist), 202 test cleanup, 203 bug hunt (difficulty 2 first), 204 disk cleanup.
 
 ## Maintenance
 
@@ -44,36 +44,11 @@ none
 none
 
 
-## Paged
-
-- **More fight styles:** a building contest for builder Matt, a sea race. Matt revives these when Julia seems bored of the current fights.
-- **KID in the Shape-Shifter** (160): it never comes up there; its only neighbour is LID (LIP-LID-KID, too short to be drawn, all fix-it). KIT or KIN would fix it but are poor words. Default: leave; KID is read in the other rooms.
-- **Opening's time budget** (165): the 250 ms rune beat leaves `opening.spec`'s 26 s limit to PICK A MOVE! about 1 s of room (seed 2 at 24.9 s). Default: leave; trim the opening if it goes red.
-- **Crushing Coil's head is a little blobby** (165). Default: leave until a polish pass touches battle art.
-- **Voice fingerprint gaps** (159): `TAIL_SECONDS` / `trimMp3` and `MP3_KBPS` are outside line fingerprints; including them re-synthesises every line. Default: leave (changing them needs `--force`).
-- **Voice manifest split per group** (148): saves 30-50 ms a boot. Default: leave (Matt agreed).
-- **Meryl's two pictures don't match** (172): the rider (fox 6, ranger) and the on-foot pick and face cards (foot 3, star hem) differ in skin tone and robe. Default: leave as picked; the fix is a redraw of one, or face and pick cards cut from fox 6.
-- **Meryl's letters are silent** (172): the tiles over her head aren't voiced. Default: leave; voicing the sounds is a small change in `letterRow`.
-- **Cosmetic refactors** (132): split `tests/qa/qa.pw.ts`, a home for `sceneGen`, notes out of `content/art/prompts.ts`. No rush; queue only with other work there.
-- **Small code calls** (179): delete `FLIP_TO_FACE` (always true); VoiceBank warns on a `MANIFEST_VERSION` mismatch; rename `src/scenes/minigames` → `src/scenes/parked` and move `sceneGen.ts` out of `src/fx/` (unblocked by 180). Queue with other work there.
-- **Unify `firstSound` on the sound-based helper** (Matt, 2026-11-16, from 179): bank.ts's spelling-based one goes; SH/TH distractors change. Queue with other work in the bank or rhyme room.
-- **Julia outfits beside Smaug / Jörmungandr** (194): most allies give her a matching outfit; these two (like Ellie, Scar, Meryl, Dada Matt) have none. Default: none; a dragon-rider or sea-explorer outfit is a later art round if Matt wants one.
-
 ## Pending fixes
 
 Each item names the checkpoint it is due from; due items are top-level bullets that say "due" (the digest copies only those). Conductor findings never go here: only in `C:\Code\claude-conductor\planner-notes.md` *For HANDOFF Open*.
 
 None. The new-character checklist is in the queued general cleanup's prompt.
-
-## Planner habits
-
-Rules for the planner itself: followed, never listed back to Matt (Matt, 2026-10-25).
-
-- **Bridge and requests:** stage `state.md` fresh before a request and diff the request against it; read the inbox's *Red* before processing a report (conductor can overrule `status: done`); a stranded red branch lands with **land X**; every bridge upload goes to a fresh workspace path, never edited after; `expectedMtimeMs` only when replacing an existing file; request receipts can take ~5 s; once a conductor prompt is called ready, additions are a line Matt pastes into its session; to stop and restart work, **pause R** / **resume R**, never a tell asking an item to wait; after a critical tell, check its receipt says delivered.
-- **Sessions 13-14:** re-stage `inbox.md` before **review next** / **check**. A bug hunt item gets `ultracode: true`. An art or candidate prompt ends at `pick:`. Promotion is one `npm run art:pick -- <id> <n|keep> …` plus its commit (191): a parked edit on the next serial item, never an item of its own. Check a `state.md` premise against the repo before it goes in a prompt. Stage `review.md` only after the `review:` signal's receipt exists. Before saying a picker waits, read its `picks\<name>.choices.json`. Stage a write's receipts after the write's result and re-stage the same set once on a miss (one missing receipt fails the whole call); never list a folder or stage the inbox to confirm a write.
-- **Session 15:** an investigation prompt for something Matt saw quotes his concrete symptom (the screen, the character, which server) and must reproduce that exact case (148 measured the default cast and missed Jasmine; 150 redid it). A question Matt pastes with no other context: answer it with the planner's best take as the first call (152's answer landed 18 s after its default).
-- **Session 18:** check an item is running (inbox *Now*) before a `tell:`; one finished gets a follow-up or a parked edit. A prompt names only paths conductor lets an item write (its worktree and the Drive home `C:\Code\gdrive-sync\wordwarriors`); anything else goes through the planner or Matt. Every bridge commit goes from a fresh `/mnt/user-data/outputs/` path, never one already committed: 184's rewrite arrived as stale bytes (conductor 128), and a receipt's change list (`rewritten: … (needs_pick … added; body +N −M)`) or `identical bytes` shows whether an edit landed. Write a prompt from the goal and Matt's rulings, never from an executor's step list or `carry:` checklist (190 copied 189's and was overbuilt).
-- **Session 19:** to check a repo premise (an asset, a cast list), stage the named file or grep a staged one; never list a big folder like `public/art` (one listing cost ~400 entries).
 
 ## Flags
 
