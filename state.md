@@ -8,7 +8,7 @@ Every item for Matt sits in exactly one place. **Waiting on Matt**: what queued 
 
 - `wordwarriors`: ../wordwarriors (game code). Run target `game` (port 5240 since conductor 119, Nov 14). Voice build needs `uv` on PATH.
 
-## Where it stands (session 19 closed 2026-11-18 ~5:10pm)
+## Where it stands (conductor session 16 closed 2026-12-22 ~10:50pm)
 
 - **The episode:** bedroom wake-up → entry-hall warm-up (sounds only, no letter names) → the quest place's hub (a story scene ending in a gift word, on a spot drawn for that story) → two side rooms (door a alternates Charge, two words a visit, and the Stretchy Bridge; door b the Shape-Shifter in 3 episodes of 7, never two running, else the rhyme room, fetch frames or the word machine; no side-room game repeats from last episode) → battle 1 → retreat and the attic's counter sentence → battle 2 → the reformed villain's sorry → victory scene → recap. Cast (the newest allies are good Kronos and good Bavmorda (200), before them good Smaug and good Jörmungandr (194; both dragons sit on both lists, never both sides in one episode); the villains' newest are Seraphina, Scar, Meryl, Jasmine and Anna (199), each with a fight of its own; no family member is ever a villain (Matt, 2026-12-22); before them Kronos (195: a titan with time theming, counter KEY, his own `titan_showdown` fight, Evil Kronos a size-2.4 battle giant)), places, fights (Evil Smaug's story fight in about half his episodes), rooms and words are drawn per episode, with rotation memory.
 - **Choice mode** (174): an adult starts it with 3 / blue on the title or Dad's 2 in the bedroom; Julia picks the ally and the villain on big cards, the rest is drawn, her picks stay out of rotation memory and her play counts.
