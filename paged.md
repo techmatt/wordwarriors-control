@@ -10,3 +10,6 @@
 - **Cosmetic refactors** (132): split `tests/qa/qa.pw.ts`, notes out of `content/art/prompts.ts`. No rush; queue only with other work there.
 - **Unify `firstSound` on the sound-based helper** (Matt, 2026-11-16, from 179): bank.ts's spelling-based one goes; SH/TH distractors change. Queue with other work in the bank or rhyme room.
 - **Julia outfits beside Smaug / Jörmungandr** (194): most allies give her a matching outfit; these two (like Ellie, Scar, Meryl, Dada Matt) have none. Default: none; a dragon-rider or sea-explorer outfit is a later art round if Matt wants one.
+- **M93, missed words come back late** (203): a median 8-9 episodes in simulation; a bigger weight doesn't cure it and delays new words. Default: leave. Hunt's pick: a due date, back within 5 episodes, at most one such word an episode.
+- **M94, one move word can take over** (203): each miss keeps it coming back, so it is the right pad 3-4x its share. Default: leave, as 198 ruled. Hunt's pick: three right reads in a row make it "read well" again; do it with M93.
+- **M95, "These stones are quiet. Read them yourself!"** (203): opens every level 2 bridge, three times a visit. Default: leave. Hunt's pick: once a visit, then the usual slide line.
