@@ -21,7 +21,7 @@ Every item for Matt sits in exactly one place. **Waiting on Matt**: what queued 
 
 ## Queued and running
 
-In order: 199 five villains (Seraphina, Scar, Meryl, Jasmine, Anna, each with a fight of its own; no evil family members, Matt 2026-12-22; it also promotes 198's 29 word pictures, all picked), then the "read" voicing and stuck Charge slot fixes, general cleanup (holds the new-character checklist), test cleanup, bug hunt (difficulty 2 first), disk cleanup.
+In order: 200 ("read" voicing, stuck Charge slot, good Kronos and good Bavmorda as allies, the heard-words rule), 201 general cleanup (holds the new-character checklist), 202 test cleanup, 203 bug hunt (difficulty 2 first), 204 disk cleanup. `art_alts_199` (backdrops, forts, lamp, carpet) waits on Matt's picks: promote with `--round=art_alts_199`; a new ice fort also needs its cracked version drawn to match.
 
 ## Maintenance
 
