@@ -21,7 +21,7 @@ Every item for Matt sits in exactly one place. **Waiting on Matt**: what queued 
 
 ## Queued and running
 
-In order: 200 ("read" voicing, stuck Charge slot, good Kronos and good Bavmorda as allies, the heard-words rule, 199's two changed pictures), 201 general cleanup (holds the new-character checklist), 202 test cleanup, 203 bug hunt (difficulty 2 first), 204 disk cleanup.
+In order: 202 test cleanup (running), 203 bug hunt (difficulty 2 first; also the fights `npm run qa` doesn't play yet: Kronos's and 199's five), 204 disk cleanup.
 
 ## Maintenance
 
@@ -48,7 +48,7 @@ none
 
 Each item names the checkpoint it is due from; due items are top-level bullets that say "due" (the digest copies only those). Conductor findings never go here: only in `C:\Code\claude-conductor\planner-notes.md` *For HANDOFF Open*.
 
-None. The new-character checklist is in the queued general cleanup's prompt.
+None.
 
 ## Flags
 
