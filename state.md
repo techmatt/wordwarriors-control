@@ -20,14 +20,14 @@ Every item for Matt sits in exactly one place. **Waiting on Matt**: what queued 
 - **Last session (16 by conductor's count, items 198-205):** 198 difficulty 2, new words first and 29 new words; 199 five new villains, each with a fight of its own, and no evil family; 200 the "read" voicing, Charge's stuck letter, good Kronos and good Bavmorda as allies; 201 general cleanup; 202 test cleanup. Ruled during 203 (the planner's take, Matt may reverse): any word she read always has its effect in battle (super, fetched thing or gift); ordinary moves keep the villain's half-shrug in battle 1. 204 disk cleanup; 205 freed the vocabulary, settled 201's calls and added the progress readout.
 ## Queued and running
 
-Nothing queued or running. Parked: Matt's pick of the black sedan (`art_alts_209`), for the next item that isn't a template.
+Nothing queued or running. Parked, for the next item that isn't a template: Matt's pick of the black sedan (`art_alts_209`), and his calls of 2026-12-24 (missed words back sooner, M93-M96, small pacing fixes, MICE removed).
 
 
 ## Maintenance
 
 Triggers: **bug hunt** after a wave of big features or a new surface; **general cleanup** after ~10 feature items or a large rework; **cleanup** when audit notes pile up; **test cleanup** when a full run has grown ~1.5×; **claude.md cleanup** when CLAUDE.md is long or stale; **disk space cleanup** after much generated media; **content cleanup** only when Matt asks; **trim state** past ~25 KB. Bug hunts start from *Categories to hunt (Matt)* at the top of `docs/qa-findings.md`, and resume from the last hunt's *Where the next hunt resumes*.
 
-- Bug hunt: 212 (2026-12-24, Hunt 15; stopped on yield; M93-M96 are in `paged.md`; resume from its *Where the next hunt resumes*). The status sweep has finished every fight.
+- Bug hunt: 212 (2026-12-24, Hunt 15; stopped on yield; M93-M96 are ruled and parked; resume from its *Where the next hunt resumes*). The status sweep has finished every fight.
 - General cleanup: 211 (2026-12-24; its deferred calls are in `paged.md`).
 - Cleanup: 076 (2026-10-21).
 - Test cleanup: 202 (2026-12-22; nothing owed from 105. Next idea: Phaser's frame limit, which keeps battles from running faster than 10x in tests).
