@@ -17,6 +17,5 @@
 - **Letter-sound records are frozen** (207): only Charge's judged reads fed them, so its lean to shaky sounds no longer updates. Default: leave; the fix is feeding them from judged games (warm-up, bridge, Shape-Shifter).
 - **"Ha!"** (211): a second copy of `vocal()`. Default: leave until sounds are next worked on.
 - **Checker's sentence-room budget** (211): 60 s predates two sentences a visit. Default: leave; set it from measured visits.
-- **Three deletions** (211): the outfit-heights test in `hunt7.spec`, good Kronos in `allies.spec`, `tests/shots/sheet.ts`. Default: leave; do with the next item there.
 - **Docs-only changes skip the browser lane** (213). Default: leave as is.
 - **Split `docs/rulings.md`** (213): only if it fills again (*Battle layout* and *Screens* move out).
