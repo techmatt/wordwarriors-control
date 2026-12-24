@@ -20,11 +20,13 @@ Every item for Matt sits in exactly one place. **Waiting on Matt**: what queued 
 - **Last session (17, items 206-216):** 206 the 40 early-reader words, little words and spoken power names; 207 less idle, more doing; 208 good Tiamat and EvilRilla; 209 throwing by reading and the black sedan; 210-213 a retro, general cleanup, hunt 15 and a docs cleanup; 214 no empty presses. Standing from before (the planner's take, Matt may reverse): any word she read always has its effect in battle; ordinary moves keep the villain's half-shrug in battle 1. **Session 18:** 215 the eight magic bedrooms, built and picked but not promoted; 216 Evil Julia's 20 looks, picked, with the recap back to its pre-207 play and the sentence game's turn starting by itself; 217 `docs/words.txt`, the live words by spelling and role (read it before proposing words; `npm run bank:audit` rewrites it). Matt still to record short OO, OY, AR and ZH.
 ## Queued and running
 
-Nothing queued.
+In order:
 
-- **Bedrooms (215):** Matt's looks are saved in picker `magic_bedrooms_rooms`. The rooms are in no episode until promoted: `npm run art:bedroom -- ice_palace 1 wizard_tower 1 robot_workshop 3 dragon_nest 2 hero_base 2 jungle_treehouse 2 desert_palace 1 clock_tower 1`, then commit.
-- **Evil Julia (216):** liked looks, picker `evil_julia`: 1 Shadow Queen, 14 Robot Commander, 17 Raven Girl, 19 Midnight Princess. Her role, fight, moves and lines are Matt's to decide; `NEVER_VILLAINS` keeps her out until then, and making her a villain changes the no-evil-family ruling for her. Raven Girl is on a magenta screen, which `art:pick` cannot cut today (216's report).
-- Her readout: `read(what="data", name="readout")`; `npm run progress:readout` refreshes it.
+- **218:** the eight bedrooms go live in Matt's picked looks; the recap's first-card overlap, two flaky battle tests, 211's three deletions; `docs/content.md` trimmed.
+- **219:** Evil Julia as a villain. The planner's draft, Matt may adjust: Julia's mirror twin, all four picked looks as costumes she changes between (Shadow Queen, Robot Commander, Raven Girl, Midnight Princess), a signature move each, a mirror-match fight, counter TEDDY. She leaves `NEVER_VILLAINS`; Ellie and the dads stay in it.
+- **220:** bug hunt over the bedrooms, Evil Julia, the recap and the sentence game.
+
+Her readout: `read(what="data", name="readout")`; `npm run progress:readout` refreshes it.
 
 ## Maintenance
 
