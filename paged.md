@@ -17,3 +17,6 @@
 - **Disk, live art's full-size originals** (204): ~1.07 GB PNG; lossless WebP would shrink them but every art tool must learn to read it. Default: keep.
 - **BUSH back** (206): short OO is its own sound now, so BUSH can return once Matt records it. Default: stays stored.
 - **Hosted recorder is behind** (206): the live `phonics-recorder.html` lacks the repo's new cards (executors can't write there); the repo's own copy has them. Default: record from the repo's copy; the next `syncHosted` run from main brings the hosted one level.
+- **Throws in battle are unjudged** (207): she presses green to throw each bag or charged word; nobody checks the read. Default: leave. Idea: *Throw the right one*, the partner asks and she picks the written word from two or three.
+- **Blend it first** (207, idea): after a charged word's sounds in battle, she picks its picture before the word is said. Default: not built.
+- **Letter-sound records are frozen** (207): only Charge's judged reads fed them, so its lean to shaky sounds no longer updates. Default: leave; the fix is feeding them from judged games (warm-up, bridge, Shape-Shifter).
