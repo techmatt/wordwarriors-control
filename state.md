@@ -22,6 +22,8 @@ Every item for Matt sits in exactly one place. **Waiting on Matt**: what queued 
 
 215 (running): eight magic bedrooms, each with a showpiece (from Math Warriors' ships; any ally, rotating; ends at a picker, and a room goes live when its set is promoted). Then 216: 20 looks of Evil Julia (mostly black) for Julia to pick from, art only; what she does is decided with Matt after the picks, and making her a villain would change the no-evil-family ruling for her. It carries the recap as it was before 207, the sentence turn starting by itself, and Charge's pause.
 
+Then 217: a generated one-page list of the live words by spelling and role, under `docs/`, for the planner to read before proposing words. Her readout is readable now: `read(what="data", name="readout")`; `npm run progress:readout` refreshes it.
+
 
 ## Maintenance
 
