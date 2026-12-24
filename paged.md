@@ -20,3 +20,4 @@
 - **Three deletions** (211): the outfit-heights test in `hunt7.spec`, good Kronos in `allies.spec`, `tests/shots/sheet.ts`. Default: leave; do with the next item there.
 - **Docs-only changes skip the browser lane** (213). Default: leave as is.
 - **Split `docs/rulings.md`** (213): only if it fills again (*Battle layout* and *Screens* move out).
+- **Three empty presses left** (214): getting out of bed (6 s, then by itself), casting the word in the Charge room (2.5 s, then by itself), the green that starts her turn at a sentence (no timeout). Default: leave. Planner's pick: remove the sentence one, keep the other two.
