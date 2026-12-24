@@ -28,11 +28,11 @@ For the next bug hunt: run the repaired status sweep (`QA_SET=hunt14 QA_TAG=<tag
 
 Triggers: **bug hunt** after a wave of big features or a new surface; **general cleanup** after ~10 feature items or a large rework; **cleanup** when audit notes pile up; **test cleanup** when a full run has grown ~1.5×; **claude.md cleanup** when CLAUDE.md is long or stale; **disk space cleanup** after much generated media; **content cleanup** only when Matt asks; **trim state** past ~25 KB. Bug hunts start from *Categories to hunt (Matt)* at the top of `docs/qa-findings.md`, and resume from the last hunt's *Where the next hunt resumes*.
 
-- Bug hunt: 203 (2026-12-23, Hunt 14; stopped on yield; its three calls, M93-M95, are in `paged.md`; resume from its *Where the next hunt resumes*).
-- General cleanup: 201 (2026-12-22; parked games in `src/scenes/parked/`; its deferred calls were settled in 205; `content.md`, `rulings.md`, `README.md` and `CLAUDE.md` sit at their size budget, so an addition needs a cut).
+- Bug hunt: 212 (2026-12-24, Hunt 15; stopped on yield; M93-M96 are in `paged.md`; resume from its *Where the next hunt resumes*). The status sweep has finished every fight.
+- General cleanup: 211 (2026-12-24; its deferred calls are in `paged.md`).
 - Cleanup: 076 (2026-10-21).
 - Test cleanup: 202 (2026-12-22; nothing owed from 105. Next idea: Phaser's frame limit, which keeps battles from running faster than 10x in tests).
-- claude.md cleanup: 180 (2026-11-16; 15.0 KB).
+- claude.md cleanup: 213 (2026-12-24; every doc is under its size budget with room again).
 - Disk space cleanup: 204 (2026-12-23; 5.3 → 3.2 GB; its delete calls are in `paged.md`). Hunt shots are JPEG now (~6x smaller); a hunt's shots thin once its Matt's-calls rows are ruled (`tests/qa/prune.ts`).
 - Content cleanup: 127 (2026-10-23, the word audit).
 
