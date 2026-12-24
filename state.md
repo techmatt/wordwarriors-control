@@ -20,7 +20,7 @@ Every item for Matt sits in exactly one place. **Waiting on Matt**: what queued 
 - **Last session (16 by conductor's count, items 198-205):** 198 difficulty 2, new words first and 29 new words; 199 five new villains, each with a fight of its own, and no evil family; 200 the "read" voicing, Charge's stuck letter, good Kronos and good Bavmorda as allies; 201 general cleanup; 202 test cleanup. Ruled during 203 (the planner's take, Matt may reverse): any word she read always has its effect in battle (super, fetched thing or gift); ordinary moves keep the villain's half-shrug in battle 1. 204 disk cleanup; 205 freed the vocabulary, settled 201's calls and added the progress readout.
 ## Queued and running
 
-Nothing queued or running. Picker `art_alts_208` waits for Matt's picks (EvilRilla, the car, the city, Tiamat's face, the Wind-up Rat; good pictures are live already). After promoting, look at the chase once: a new car keeps the places in `ON`, a new street the pavement heights in `PAVE` (`src/battle/stages/chase.ts`).
+Nothing queued or running. `art_alts_208` is picked: the new city street is parked, the rest keep. Not queued: the chase car redrawn as a black sedan, which is what Dada Jason's car is (Matt, 2026-12-23); it keeps the places in `ON` (`src/battle/stages/chase.ts`), and the blue car in the street picture should match.
 
 For the next bug hunt after 205: `npm run qa` doesn't play Kronos's fight or 199's five.
 
