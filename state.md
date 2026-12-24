@@ -22,7 +22,6 @@ Every item for Matt sits in exactly one place. **Waiting on Matt**: what queued 
 
 In order:
 
-- **218:** the eight bedrooms go live in Matt's picked looks; the recap's first-card overlap, two flaky battle tests, 211's three deletions; `docs/content.md` trimmed.
 - **219:** Evil Julia as a villain. The planner's draft, Matt may adjust: Julia's mirror twin, all four picked looks as costumes she changes between (Shadow Queen, Robot Commander, Raven Girl, Midnight Princess), a signature move each, a mirror-match fight, counter TEDDY. She leaves `NEVER_VILLAINS`; Ellie and the dads stay in it.
 - **220:** bug hunt over the bedrooms, Evil Julia, the recap and the sentence game.
 
