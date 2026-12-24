@@ -18,3 +18,12 @@
 - **Hosted recorder is behind** (206): the live `phonics-recorder.html` lacks the repo's new cards (executors can't write there); the repo's own copy has them. Default: record from the repo's copy; the next `syncHosted` run from main brings the hosted one level.
 - **Blend it first** (207, idea): after a charged word's sounds in battle, she picks its picture before the word is said. Default: not built.
 - **Letter-sound records are frozen** (207): only Charge's judged reads fed them, so its lean to shaky sounds no longer updates. Default: leave; the fix is feeding them from judged games (warm-up, bridge, Shape-Shifter).
+- **M96, body parts to fetch** (212): ELLIE NEEDS A NOSE, WE NEED A FOOT. Default: leave. Hunt's pick (and the planner's): keep NOSE, FOOT, LEG and THUMB out of those sentences, as HAND is.
+- **Story fight's pace between bag volleys** (211): 1.4 s against 0.8 s elsewhere. Default: leave. Pick: match it.
+- **Charge's pause between the two passes** (211, `RUNE_BEATS`): ~160 ms, so they nearly touch. Default: leave. Pick: ~250 ms.
+- **MICE** (211): nothing draws it since 208. Default: stored. Pick: remove it and its code.
+- **"Ha!"** (211): a second copy of `vocal()`. Default: leave until sounds are next worked on.
+- **Checker's sentence-room budget** (211): 60 s predates two sentences a visit. Default: leave; set it from measured visits.
+- **Three deletions** (211): the outfit-heights test in `hunt7.spec`, good Kronos in `allies.spec`, `tests/shots/sheet.ts`. Default: leave; do with the next item there.
+- **Docs-only changes skip the browser lane** (213). Default: leave as is.
+- **Split `docs/rulings.md`** (213): only if it fills again (*Battle layout* and *Screens* move out).
