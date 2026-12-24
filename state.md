@@ -20,9 +20,8 @@ Every item for Matt sits in exactly one place. **Waiting on Matt**: what queued 
 - **Last session (16 by conductor's count, items 198-205):** 198 difficulty 2, new words first and 29 new words; 199 five new villains, each with a fight of its own, and no evil family; 200 the "read" voicing, Charge's stuck letter, good Kronos and good Bavmorda as allies; 201 general cleanup; 202 test cleanup. Ruled during 203 (the planner's take, Matt may reverse): any word she read always has its effect in battle (super, fetched thing or gift); ordinary moves keep the villain's half-shrug in battle 1. 204 disk cleanup; 205 freed the vocabulary, settled 201's calls and added the progress readout.
 ## Queued and running
 
-Overnight (Dec 23-24), in order: general cleanup, bug hunt 15 (207's and 209's new flow first), claude.md cleanup (and the other docs at their size budget). Parked: Matt's pick of the black sedan (`art_alts_209`), for the next item that isn't a template.
+Nothing queued or running. Parked: Matt's pick of the black sedan (`art_alts_209`), for the next item that isn't a template.
 
-For the next bug hunt: run the repaired status sweep (`QA_SET=hunt14 QA_TAG=<tag> npm run qa -- -g "qa status"`) over 199's five fights and the others it hasn't reached, Kronos's and the car chase included; look at its "giveaway" findings (a word printed beside its picture: BIKE, SLUG, LEG, HUT), which may only show after she answered.
 
 ## Maintenance
 
