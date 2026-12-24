@@ -19,3 +19,6 @@ repo = "wordwarriors"
 command = "npm install && npm run dev -- --port 5240 --strictPort"
 url = "http://localhost:5240/"
 ready_seconds = 180
+
+[data]   # outside git, readable by the planner
+readout = "C:/Code/gdrive-sync/wordwarriors/readout"
