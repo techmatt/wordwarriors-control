@@ -20,10 +20,11 @@ Every item for Matt sits in exactly one place. **Waiting on Matt**: what queued 
 - **Last session (17, items 206-216):** 206 the 40 early-reader words, little words and spoken power names; 207 less idle, more doing; 208 good Tiamat and EvilRilla; 209 throwing by reading and the black sedan; 210-213 a retro, general cleanup, hunt 15 and a docs cleanup; 214 no empty presses. Standing from before (the planner's take, Matt may reverse): any word she read always has its effect in battle; ordinary moves keep the villain's half-shrug in battle 1. **Session 18:** 215 the eight magic bedrooms, built and picked but not promoted; 216 Evil Julia's 20 looks, picked, with the recap back to its pre-207 play and the sentence game's turn starting by itself; 217 `docs/words.txt`, the live words by spelling and role (read it before proposing words; `npm run bank:audit` rewrites it). Matt still to record short OO, OY, AR and ZH.
 ## Queued and running
 
-215 (running): eight magic bedrooms, each with a showpiece (from Math Warriors' ships; any ally, rotating; ends at a picker, and a room goes live when its set is promoted). Then 216: 20 looks of Evil Julia (mostly black) for Julia to pick from, art only; what she does is decided with Matt after the picks, and making her a villain would change the no-evil-family ruling for her. It carries the recap as it was before 207, the sentence turn starting by itself, and Charge's pause.
+Nothing queued.
 
-Then 217: a generated one-page list of the live words by spelling and role, under `docs/`, for the planner to read before proposing words. Her readout is readable now: `read(what="data", name="readout")`; `npm run progress:readout` refreshes it.
-
+- **Bedrooms (215):** Matt's looks are saved in picker `magic_bedrooms_rooms`. The rooms are in no episode until promoted: `npm run art:bedroom -- ice_palace 1 wizard_tower 1 robot_workshop 3 dragon_nest 2 hero_base 2 jungle_treehouse 2 desert_palace 1 clock_tower 1`, then commit.
+- **Evil Julia (216):** liked looks, picker `evil_julia`: 1 Shadow Queen, 14 Robot Commander, 17 Raven Girl, 19 Midnight Princess. Her role, fight, moves and lines are Matt's to decide; `NEVER_VILLAINS` keeps her out until then, and making her a villain changes the no-evil-family ruling for her. Raven Girl is on a magenta screen, which `art:pick` cannot cut today (216's report).
+- Her readout: `read(what="data", name="readout")`; `npm run progress:readout` refreshes it.
 
 ## Maintenance
 
