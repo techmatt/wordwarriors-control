@@ -17,4 +17,3 @@
 - **Disk, live art's full-size originals** (204): ~1.07 GB PNG; lossless WebP would shrink them but every art tool must learn to read it. Default: keep.
 - **BUSH back** (206): short OO is its own sound now, so BUSH can return once Matt records it. Default: stays stored.
 - **Hosted recorder is behind** (206): the live `phonics-recorder.html` lacks the repo's new cards (executors can't write there); the repo's own copy has them. Default: record from the repo's copy; the next `syncHosted` run from main brings the hosted one level.
-- **Little gaps are mostly THE IS OF WAS** (206): the attic's frames hold only those. Default: leave, the battle choice evens it out; more attic frames with the other twelve would fix it.
