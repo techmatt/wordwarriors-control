@@ -20,7 +20,7 @@ Every item for Matt sits in exactly one place. **Waiting on Matt**: what queued 
 - **Last session (16 by conductor's count, items 198-205):** 198 difficulty 2, new words first and 29 new words; 199 five new villains, each with a fight of its own, and no evil family; 200 the "read" voicing, Charge's stuck letter, good Kronos and good Bavmorda as allies; 201 general cleanup; 202 test cleanup. Ruled during 203 (the planner's take, Matt may reverse): any word she read always has its effect in battle (super, fetched thing or gift); ordinary moves keep the villain's half-shrug in battle 1. 204 disk cleanup; 205 freed the vocabulary, settled 201's calls and added the progress readout.
 ## Queued and running
 
-215 (running): eight magic bedrooms, each with a showpiece (from Math Warriors' ships; any ally, rotating; ends at a picker, and a room goes live when its set is promoted).
+215 (running): eight magic bedrooms, each with a showpiece (from Math Warriors' ships; any ally, rotating; ends at a picker, and a room goes live when its set is promoted). Then 216: 20 looks of Evil Julia (mostly black) for Julia to pick from, art only; what she does is decided with Matt after the picks, and making her a villain would change the no-evil-family ruling for her. It carries the recap as it was before 207, the sentence turn starting by itself, and Charge's pause.
 
 
 ## Maintenance
