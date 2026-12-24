@@ -20,7 +20,7 @@ Every item for Matt sits in exactly one place. **Waiting on Matt**: what queued 
 - **Last session (16 by conductor's count, items 198-205):** 198 difficulty 2, new words first and 29 new words; 199 five new villains, each with a fight of its own, and no evil family; 200 the "read" voicing, Charge's stuck letter, good Kronos and good Bavmorda as allies; 201 general cleanup; 202 test cleanup. Ruled during 203 (the planner's take, Matt may reverse): any word she read always has its effect in battle (super, fetched thing or gift); ordinary moves keep the villain's half-shrug in battle 1. 204 disk cleanup; 205 freed the vocabulary, settled 201's calls and added the progress readout.
 ## Queued and running
 
-214: no waiting for a press that isn't a question (the recap and the fights run by themselves; Matt, 2026-12-24). It carries: Matt's pick of the black sedan (`art_alts_209`), and his calls of 2026-12-24 (missed words back sooner, M93-M96, small pacing fixes, MICE removed).
+214: no waiting for a press that isn't a question (the recap and the fights run by themselves; Matt, 2026-12-24). It carries: Matt's pick of the black sedan (`art_alts_209`), and his calls of 2026-12-24 (missed words back sooner, M93-M96, small pacing fixes, MICE removed). Then 215: eight magic bedrooms, each with a showpiece (from Math Warriors' ships; any ally, rotating; ends at a picker, and a room goes live when its set is promoted).
 
 
 ## Maintenance
