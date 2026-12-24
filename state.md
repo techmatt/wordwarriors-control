@@ -48,8 +48,6 @@ none
 
 Each item names the checkpoint it is due from; due items are top-level bullets that say "due" (the digest copies only those). Conductor findings never go here: only in `C:\Code\claude-conductor\planner-notes.md` *For HANDOFF Open*.
 
-- **Her readout readable by the planner** (due from checkpoint #6971): a `[data]` table in `conductor.toml` naming `C:\Code\gdrive-sync\wordwarriors\readout`; session 17 proposed words without seeing her scores.
-- **A one-page word list** (due from checkpoint #6971): a generated file of the live words by spelling and role, kept current by the bank's own script; session 17 read `bank.ts` in four parts to learn what was in it.
 
 ## Flags
 
