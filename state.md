@@ -19,7 +19,7 @@ Every item for Matt sits in exactly one place. **Waiting on Matt**: what queued 
 - **Last session (16 by conductor's count, items 198-205):** 198 difficulty 2, new words first and 29 new words; 199 five new villains, each with a fight of its own, and no evil family; 200 the "read" voicing, Charge's stuck letter, good Kronos and good Bavmorda as allies; 201 general cleanup; 202 test cleanup. Ruled during 203 (the planner's take, Matt may reverse): any word she read always has its effect in battle (super, fetched thing or gift); ordinary moves keep the villain's half-shrug in battle 1. 204 disk cleanup; 205 freed the vocabulary, settled 201's calls and added the progress readout.
 ## Queued and running
 
-Nothing queued or running. Parked: promoting Matt's 40 picks for 206's words (`art_alts_206`), which takes them live; the next serial item carries it.
+207, less waiting, more doing (Matt, 2026-12-23: cut Julia's idle time, more active learning): Charge without Dad and each sound twice, no game waits for Dad, two finds in the entry hall, three choices a battle part, two sentences a side room, idle stretches trimmed. It carries the promotion of Matt's 40 picks for 206's words, which takes them live.
 
 For the next bug hunt after 205: `npm run qa` doesn't play Kronos's fight or 199's five.
 
