@@ -9,3 +9,4 @@ Rules for the planner itself: followed, never listed back to Matt (Matt, 2026-10
 - **Session 19:** to check a repo premise (an asset, a cast list), stage the named file or grep a staged one; never list a big folder like `public/art` (one listing cost ~400 entries).
 - **Session 16:** a caution goes in a prompt only if Matt asked for it or a rule needs it (WITCH and WAND were a restriction he had already ruled out). Creating an artifact from a type returns its instructions: don't also describe the type first.
 - **Session 16, answers:** check that an answer's rule and its examples agree before sending it (203's first answer said "supers only" and named three fetched words; it cost a second question).
+- **Session 17 (retro 210):** every "any X has to..." in a goal also stands as a bar in *Done when* (199's "any gift word" was only in the goal, was skipped, and cost a hunt's finding).
