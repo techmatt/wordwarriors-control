@@ -20,3 +20,5 @@
 - **Docs-only changes skip the browser lane** (213). Default: leave as is.
 - **Split `docs/rulings.md`** (213): only if it fills again (*Battle layout* and *Screens* move out).
 - **Journey map freeze** (220): one freeze of several seconds after the last battle, seen once while the whole machine lagged. Default: watch; trace it if it happens again.
+- **Santa's speaking pace** (223): he and Meryl are the quickest narrators, a little quicker than Dada Matt. Default: keep; slowing him is one number in `voices.json` plus a rebuild of his lines.
+- **`voice:build` retry** (223): edge-tts throttles and refuses lines on a big build, so it took many runs. Default: leave until the next new narrator; the fix is a retry with back-off inside the build.
