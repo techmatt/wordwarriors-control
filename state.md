@@ -30,7 +30,7 @@ Her readout: `read(what="data", name="readout")`; `npm run progress:readout` ref
 
 Triggers: **bug hunt** after a wave of big features or a new surface; **general cleanup** after ~10 feature items or a large rework; **cleanup** when audit notes pile up; **test cleanup** when a full run has grown ~1.5×; **claude.md cleanup** when CLAUDE.md is long or stale; **disk space cleanup** after much generated media; **content cleanup** only when Matt asks; **trim state** past ~25 KB. Bug hunts start from *Categories to hunt (Matt)* at the top of `docs/qa-findings.md`, and resume from the last hunt's *Where the next hunt resumes*.
 
-- Bug hunt: 212 (2026-12-24, Hunt 15; stopped on yield; M93-M96 are ruled and built (214); resume from its *Where the next hunt resumes*). The status sweep has finished every fight.
+- Bug hunt: 220 (2026-12-24, Hunt 16, items 213-219; stopped on yield, nothing left to rule; resume from its *Where the next hunt resumes*). The status sweep has finished every fight.
 - General cleanup: 211 (2026-12-24; its deferred calls are in `paged.md`).
 - Cleanup: 076 (2026-10-21).
 - Test cleanup: 202 (2026-12-22; nothing owed from 105. Next idea: Phaser's frame limit, which keeps battles from running faster than 10x in tests).
