@@ -22,3 +22,6 @@
 - **Journey map freeze** (220): one freeze of several seconds after the last battle, seen once while the whole machine lagged. Default: watch; trace it if it happens again.
 - **Santa's speaking pace** (223): he and Meryl are the quickest narrators, a little quicker than Dada Matt. Default: keep; slowing him is one number in `voices.json` plus a rebuild of his lines.
 - **`voice:build` retry** (223): edge-tts throttles and refuses lines on a big build, so it took many runs. Default: leave until the next new narrator; the fix is a retry with back-off inside the build.
+- **New rime and silly-word voices** (224): edge-tts placeholders nobody has listened to (`rime_*`, `silly_*`). Default: keep; Matt records or respells any that sound wrong.
+- **Blended F words on the bridge** (224): FLAG and FROG stay off (M78, "fuh" plays whole). Default: keep; they are in the word machine and rhyme room.
+- **Her save outgrows the browser's last-save limit** (224): past 60,000 characters the save made as a tab closes may miss the save file until the next boot (the browser keeps its copy). Default: leave; the fix is trimming or splitting the save.
