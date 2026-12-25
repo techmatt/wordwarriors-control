@@ -19,5 +19,4 @@
 - **Checker's sentence-room budget** (211): 60 s predates two sentences a visit. Default: leave; set it from measured visits.
 - **Docs-only changes skip the browser lane** (213). Default: leave as is.
 - **Split `docs/rulings.md`** (213): only if it fills again (*Battle layout* and *Screens* move out).
-- **Evil Julia's voice** (219): she and Mirror Julia share an Irish-accented voice chosen by settings, not by ear. Default: keep unless Matt dislikes it.
 - **Journey map freeze** (220): one freeze of several seconds after the last battle, seen once while the whole machine lagged. Default: watch; trace it if it happens again.
