@@ -20,9 +20,7 @@ Every item for Matt sits in exactly one place. **Waiting on Matt**: what queued 
 - **Last session (17, items 206-216):** 206 the 40 early-reader words, little words and spoken power names; 207 less idle, more doing; 208 good Tiamat and EvilRilla; 209 throwing by reading and the black sedan; 210-213 a retro, general cleanup, hunt 15 and a docs cleanup; 214 no empty presses. Standing from before (the planner's take, Matt may reverse): any word she read always has its effect in battle; ordinary moves keep the villain's half-shrug in battle 1. **Session 18:** 215 and 218 the eight magic bedrooms, live in Matt's looks (she wakes in all nine in turn, the new ones first; recipe `docs/bedrooms.md`); 216 and 219 Evil Julia, live as a villain (Julia's mirror twin; the four picked looks are costumes she changes between, a move each; the mirror match; counter TEDDY; MIRROR JULIA once good; always beside Julia, the one exception to never both sides), with the recap back to its pre-207 play and the sentence game's turn starting by itself; 217 `docs/words.txt`, the live words by spelling and role (read it before proposing words; `npm run bank:audit` rewrites it). Matt still to record short OO, OY, AR and ZH.
 ## Queued and running
 
-In order:
-
-- **220:** bug hunt over the bedrooms, Evil Julia, the recap and the sentence game.
+Nothing queued.
 
 Her readout: `read(what="data", name="readout")`; `npm run progress:readout` refreshes it.
 
