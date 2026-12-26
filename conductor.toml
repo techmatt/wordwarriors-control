@@ -22,3 +22,4 @@ ready_seconds = 180
 
 [data]   # outside git, readable by the planner
 readout = "C:/Code/gdrive-sync/wordwarriors/readout"
+progress = "C:/Code/gdrive-sync/wordwarriors/progress"
